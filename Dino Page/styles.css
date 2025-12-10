@@ -1,0 +1,112 @@
+/* Page background */
+body{
+    background-color: rgb(139, 173, 181);
+    color: black;  
+    margin: 0;
+}
+
+/* Text styles */
+h1{
+    font-size: 36px;
+    color: #ffffff;
+    text-align: center;
+}
+
+p{
+    font-size: 20px;
+    text-align: left;
+}
+
+h2{
+    color: cadetblue;
+    text-decoration: underline;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Shared blue box style */
+.common{
+    background-color: deepskyblue;
+    border: 2px solid white;
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+/* Left sidebar */
+.left{
+    position: absolute;
+    top: 115px;
+    left: 15px;
+    width: 150px;
+}
+
+.pretty{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.ugly{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* Right sidebar */
+.right{
+    position: absolute;
+    top: 115px;
+    right: 25px;
+    width: 150px;
+}
+
+/* Big center content box */
+.main{
+    position: relative;
+    margin-top: 115px;
+    margin-left: 190px;   /* space for left box */
+    margin-right: 190px;  /* space for right box */
+    padding: 20px;
+}
+
+/* Centered image w/ border */
+.trex{
+    width: 380px;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid white;
+}
+
+/* Footer bar */
+.footer{
+    position: static;
+    bottom: 5px;
+    left: 15px;
+    right: 25px;
+    height: 25px;
+    background-color: deepskyblue;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    font-size: 14px;
+}
+
+.
+
+.topbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 40px;
+    background-color: deepskyblue;
+    border-bottom: 2px solid white;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    z-index: 999;
+}
+
+.topbar a{
+    margin-left: 15px;
+    color: black;
+}
